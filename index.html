@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ciencias de la Comunicación</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #1f3c88;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #162447;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 35px;
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        h2, h3 {
+            color: #1f3c88;
+        }
+
+        footer {
+            background-color: #162447;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* CHATBOT */
+        .chat-container {
+            width: 350px;
+            height: 460px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            font-size: 14px;
+        }
+
+        .chat-header {
+            background: #1f3c88;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+            font-weight: bold;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 10px;
+            overflow-y: auto;
+        }
+
+        .message {
+            margin-bottom: 10px;
+        }
+
+        .bot {
+            color: #1f3c88;
+        }
+
+        .user {
+            color: #2e7d32;
+            text-align: right;
+        }
+
+        .chat-input {
+            display: flex;
+            border-top: 1px solid #ddd;
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            outline: none;
+        }
+
+        .chat-input button {
+            background: #1f3c88;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        .chat-input button:hover {
+            background: #162447;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ciencias de la Comunicación</h1>
+    <p>Disciplina que analiza los procesos comunicativos en la sociedad contemporánea</p>
+</header>
+
+<nav>
+    <a href="#definicion">Definición</a>
+    <a href="#origen">Origen</a>
+    <a href="#modelos">Modelos</a>
+    <a href="#areas">Áreas</a>
+    <a href="#impacto">Impacto</a>
+    <a href="#perfil">Perfil profesional</a>
+</nav>
+
+<section id="definicion">
+    <h2>Definición</h2>
+    <p>
+        Las Ciencias de la Comunicación son un campo interdisciplinario de las ciencias sociales que estudia
+        los procesos de producción, transmisión, recepción e interpretación de mensajes dentro de contextos
+        sociales, culturales, políticos y tecnológicos.
+    </p>
+</section>
+
+<section id="origen">
+    <h2>Origen y desarrollo</h2>
+    <p>
+        Esta disciplina surge a mediados del siglo XX con el crecimiento de los medios masivos y la necesidad
+        de comprender su influencia en la opinión pública y el comportamiento social.
+    </p>
+    <p>
+        Teóricos como Harold Lasswell, Kurt Lewin y Carl Hovland aportaron modelos fundamentales para el análisis
+        de la comunicación, la persuasión y los efectos mediáticos.
+    </p>
+</section>
+
+<section id="modelos">
+    <h2>Modelos y teorías de la comunicación</h2>
+    <h3>Modelo de Lasswell</h3>
+    <p>
+        Analiza la comunicación a partir de cinco preguntas clave: ¿Quién dice qué?, ¿por qué canal?,
+        ¿a quién? y ¿con qué efecto?
+    </p>
+
+    <h3>Teorías de la persuasión</h3>
+    <p>
+        Estudian cómo los mensajes influyen en actitudes y comportamientos, considerando la fuente,
+        el mensaje y el receptor.
+    </p>
+</section>
+
+<section id="areas">
+    <h2>Áreas profesionales</h2>
+    <ul>
+        <li>Periodismo</li>
+        <li>Publicidad</li>
+        <li>Relaciones Públicas</li>
+        <li>Comunicación Organizacional</li>
+        <li>Comunicación Digital</li>
+        <li>Investigación en comunicación</li>
+    </ul>
+</section>
+
+<section id="impacto">
+    <h2>Impacto social</h2>
+    <p>
+        La comunicación es esencial para la democracia, la cultura y la construcción de la opinión pública.
+        Permite analizar fenómenos como la desinformación, la posverdad y el papel de las redes sociales.
+    </p>
+</section>
+
+<section id="perfil">
+    <h2>Perfil del comunicador social</h2>
+    <p>
+        El comunicador es un profesional crítico, creativo y ético, capaz de analizar la realidad social y
+        producir mensajes adecuados a distintos públicos y plataformas.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 | Página académica – Ciencias de la Comunicación</p>
+</footer>
+
+<!-- CHATBOT -->
+<div class="chat-container">
+    <div class="chat-header">Chatbot académico</div>
+    <div class="chat-messages" id="chatMessages">
+        <div class="message bot">
+            Hola 👋 Soy un chatbot sobre Ciencias de la Comunicación.  
+            Puedes preguntarme qué es, sus áreas o su importancia.
+        </div>
+    </div>
+    <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Escribe tu pregunta...">
+        <button onclick="sendMessage()">Enviar</button>
+    </div>
+</div>
+
+<script>
+    function sendMessage() {
+        const input = document.getElementById("userInput");
+        const message = input.value.trim();
+        if (message === "") return;
+
+        const chat = document.getElementById("chatMessages");
+
+        const userMsg = document.createElement("div");
+        userMsg.className = "message user";
+        userMsg.textContent = message;
+        chat.appendChild(userMsg);
+
+        const botMsg = document.createElement("div");
+        botMsg.className = "message bot";
+
+        const text = message.toLowerCase();
+
+        if (text.includes("qué es")) {
+            botMsg.textContent = "Las Ciencias de la Comunicación estudian cómo se producen, transmiten y reciben los mensajes en la sociedad.";
+        } else if (text.includes("áreas")) {
+            botMsg.textContent = "Incluyen periodismo, publicidad, relaciones públicas, comunicación digital y organizacional.";
+        } else if (text.includes("importancia")) {
+            botMsg.textContent = "Son importantes porque permiten comprender el impacto de los medios, la opinión pública y la democracia.";
+        } else if (text.includes("comunicador")) {
+            botMsg.textContent = "El comunicador social es un profesional crítico, creativo y ético.";
+        } else {
+            botMsg.textContent = "Buena pregunta 🤓. Estoy aprendiendo, intenta con: ¿qué es?, áreas o importancia.";
+        }
+
+        setTimeout(() => {
+            chat.appendChild(botMsg);
+            chat.scrollTop = chat.scrollHeight;
+        }, 500);
+
+        input.value = "";
+    }
+</script>
+
+</body>
+</html>
